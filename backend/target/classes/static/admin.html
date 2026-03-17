@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header class="navbar">
+<h1>⚙ Admin Dashboard</h1>
+<a class="admin-link" href="/">Home</a>
+</header>
+
+
+<div class="container">
+
+<div class="stats">
+
+<div class="stat-card">
+<h3>Total Orders</h3>
+<p id="totalOrders">--</p>
+</div>
+
+<div class="stat-card">
+<h3>Pending</h3>
+<p id="pendingOrders">--</p>
+</div>
+
+<div class="stat-card">
+<h3>Delivered</h3>
+<p id="deliveredOrders">--</p>
+</div>
+
+<div class="stat-card">
+<h3>Revenue</h3>
+<p id="revenue">₹ --</p>
+</div>
+
+</div>
+
+
+<div class="grid">
+
+<section class="card">
+
+<h2>Orders</h2>
+
+<div id="ordersList"></div>
+
+</section>
+
+
+<section class="card">
+
+<h2>Water Types</h2>
+
+<div id="waterTypes"></div>
+
+</section>
+
+</div>
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+
+</html>

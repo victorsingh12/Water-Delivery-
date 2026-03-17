@@ -1,0 +1,14 @@
+/workspaces/codespaces-blank/backend/src/main/java/com/example/water/repository/OrderRepository.java
+/workspaces/codespaces-blank/backend/src/main/java/com/example/water/controller/AdminController.java
+/workspaces/codespaces-blank/backend/src/main/java/com/example/water/model/Payment.java
+/workspaces/codespaces-blank/backend/src/main/java/com/example/water/config/SecurityConfig.java
+/workspaces/codespaces-blank/backend/src/main/java/com/example/water/model/WaterType.java
+/workspaces/codespaces-blank/backend/src/main/java/com/example/water/controller/OrderController.java
+/workspaces/codespaces-blank/backend/src/main/java/com/example/water/controller/AuthController.java
+/workspaces/codespaces-blank/backend/src/main/java/com/example/water/repository/UserRepository.java
+/workspaces/codespaces-blank/backend/src/main/java/com/example/water/repository/WaterTypeRepository.java
+/workspaces/codespaces-blank/backend/src/main/java/com/example/water/WaterApplication.java
+/workspaces/codespaces-blank/backend/src/main/java/com/example/water/controller/RootController.java
+/workspaces/codespaces-blank/backend/src/main/java/com/example/water/service/UserService.java
+/workspaces/codespaces-blank/backend/src/main/java/com/example/water/model/OrderEntity.java
+/workspaces/codespaces-blank/backend/src/main/java/com/example/water/model/User.java
